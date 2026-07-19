@@ -1,0 +1,157 @@
+2026-05-07 10:03:18 Connecting to admin@10.16.0.215:3306/inventory_system
+2026-05-07 10:03:18 Database connection successful.
+2026-05-07 10:25:52 Connecting to admin@10.16.0.215:3306/inventory_system
+2026-05-07 10:25:52 Database connection successful: 10.16.0.215
+2026-05-28 14:08:14 Connecting to admin@10.16.0.215:3306/inventory_system
+2026-05-28 14:08:28 Connecting to admin@10.16.0.215:3306/inventory_system
+2026-05-28 14:08:33 Database connection error (10.16.0.215): 2003: Can't connect to MySQL server on '10.16.0.215:3306' (timed out)
+2026-05-28 14:08:33 Connecting to admin@localhost:3306/inventory_system
+2026-05-28 14:08:35 Database connection error (localhost): 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+2026-05-28 14:08:35 Connecting to admin@127.0.0.1:3306/inventory_system
+2026-05-28 14:08:37 Database connection error (127.0.0.1): 2003: Can't connect to MySQL server on '127.0.0.1:3306' (10061 No connection could be made because the target machine actively refused it)
+2026-05-28 14:09:28 Connecting to admin@192.168.70.33:3306/inventory_system
+2026-05-28 14:09:30 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3306' (10061 No connection could be made because the target machine actively refused it)
+2026-05-28 14:09:30 Connecting to admin@localhost:3306/inventory_system
+2026-05-28 14:09:32 Database connection error (localhost): 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+2026-05-28 14:09:32 Connecting to admin@127.0.0.1:3306/inventory_system
+2026-05-28 14:15:27 Connecting to admin@192.168.70.33:3306/inventory_system
+2026-05-28 14:15:32 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3306' (timed out)
+2026-05-28 14:15:32 Connecting to admin@localhost:3306/inventory_system
+2026-05-28 14:15:34 Database connection error (localhost): 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+2026-05-28 14:15:34 Connecting to admin@127.0.0.1:3306/inventory_system
+2026-05-28 14:15:36 Database connection error (127.0.0.1): 2003: Can't connect to MySQL server on '127.0.0.1:3306' (10061 No connection could be made because the target machine actively refused it)
+2026-05-28 14:15:45 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:15:50 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:15:50 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:15:50 Database connection successful: localhost
+2026-05-28 14:15:50 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:15:55 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:15:55 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:15:55 Database connection successful: localhost
+2026-05-28 14:15:55 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:16:00 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:16:00 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:16:00 Database connection successful: localhost
+2026-05-28 14:16:05 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:16:10 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:16:10 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:16:10 Database connection successful: localhost
+2026-05-28 14:16:15 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:16:20 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:16:20 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:16:20 Database connection successful: localhost
+2026-05-28 14:16:25 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:16:30 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:16:30 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:16:30 Database connection successful: localhost
+2026-05-28 14:16:35 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:16:40 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:16:40 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:16:40 Database connection successful: localhost
+2026-05-28 14:16:45 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:16:50 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:16:50 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:16:50 Database connection successful: localhost
+2026-05-28 14:16:55 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:17:00 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:17:00 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:17:00 Database connection successful: localhost
+2026-05-28 14:17:05 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:17:10 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:17:10 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:17:10 Database connection successful: localhost
+2026-05-28 14:17:15 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:17:20 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:17:20 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:17:20 Database connection successful: localhost
+2026-05-28 14:17:25 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:17:30 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:17:30 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:17:30 Database connection successful: localhost
+2026-05-28 14:17:35 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:17:40 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:17:40 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:17:40 Database connection successful: localhost
+2026-05-28 14:17:45 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:17:50 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:17:50 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:17:50 Database connection successful: localhost
+2026-05-28 14:17:55 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:18:00 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:18:00 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:18:00 Database connection successful: localhost
+2026-05-28 14:18:05 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:18:10 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:18:10 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:18:10 Database connection successful: localhost
+2026-05-28 14:18:15 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:18:20 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:18:20 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:18:20 Database connection successful: localhost
+2026-05-28 14:18:25 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:18:30 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:18:30 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:18:30 Database connection successful: localhost
+2026-05-28 14:18:35 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:18:40 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:18:40 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:18:40 Database connection successful: localhost
+2026-05-28 14:18:45 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:18:50 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:18:50 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:18:50 Database connection successful: localhost
+2026-05-28 14:18:55 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:19:00 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:19:00 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:19:00 Database connection successful: localhost
+2026-05-28 14:19:05 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:19:10 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:19:10 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:19:10 Database connection successful: localhost
+2026-05-28 14:19:15 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:19:20 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:19:20 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:19:20 Database connection successful: localhost
+2026-05-28 14:19:25 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:19:30 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:19:30 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:19:30 Database connection successful: localhost
+2026-05-28 14:19:35 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:19:41 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:19:41 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:19:41 Database connection successful: localhost
+2026-05-28 14:19:46 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:19:51 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:19:51 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:19:51 Database connection successful: localhost
+2026-05-28 14:19:56 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:20:01 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:20:01 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:20:01 Database connection successful: localhost
+2026-05-28 14:20:06 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:20:11 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:20:11 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:20:11 Database connection successful: localhost
+2026-05-28 14:20:16 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:20:21 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:20:21 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:20:21 Database connection successful: localhost
+2026-05-28 14:20:26 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:20:31 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:20:31 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:20:31 Database connection successful: localhost
+2026-05-28 14:20:36 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:20:41 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:20:41 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:20:41 Database connection successful: localhost
+2026-05-28 14:20:46 Connecting to admin@192.168.70.33:3305/inventory_system
+2026-05-28 14:20:51 Database connection error (192.168.70.33): 2003: Can't connect to MySQL server on '192.168.70.33:3305' (timed out)
+2026-05-28 14:20:51 Connecting to admin@localhost:3305/inventory_system
+2026-05-28 14:20:51 Database connection successful: localhost
+2026-05-28 14:29:42 Connecting to admin@192.168.0.116:3305/inventory_system
+2026-05-28 14:29:42 Database connection successful: 192.168.0.116
+2026-05-28 14:29:42 Connecting to admin@192.168.0.116:3305/inventory_system
+2026-05-28 14:29:42 Database connection successful: 192.168.0.116
+2026-05-28 14:29:42 Connecting to admin@192.168.0.116:3305/inventory_system
+2026-05-28 14:29:42 Database connection successful: 192.168.0.116
+2026-06-11 14:11:35 Connecting to admin@192.168.0.116:3305/inventory_system

@@ -1,0 +1,7 @@
+{
+  "host": "10.16.0.215",
+  "port": 3306,
+  "user": "admin",
+  "password": "Inventory1234",
+  "database": "inventory_system"
+}
